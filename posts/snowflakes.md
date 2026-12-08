@@ -95,7 +95,8 @@ crystals, the flat hexagonal kind, and models what happens to one as it falls
 through a cloud.
 
 Before we go into that, please bear with me. None of this is my speciality, so
-if I’m misrepresenting something, please tell me.
+if I’m misrepresenting something, please tell me. With that out of the way,
+let’s physics.
 
 The growth rate of the snow crystal is extremely sensitive to temperature, so
 every time it passes through a slightly warmer or colder patch of air, or a
@@ -118,7 +119,7 @@ more than 400 orders of magnitude larger than for one that starts at −11°C.
 We’ve got an in!
 
 This means we don’t have to count one enormous set of snowflakes. We get to
-count a lot of much smaller ones, and the math starts matching. Nelson sorts
+count a lot of much smaller ones, and the math starts mathing. Nelson sorts
 crystals into reference classes by where and how they grow, and counts the
 possible shapes within each class.
 
@@ -173,8 +174,8 @@ That’s an hour and 44 minutes, or about two evening walks (though I rarely wal
 during heavy snow storms, admittedly).
 
 It turns out that the other end of the scale is just as extreme. For crystals
-that form near −15.4°C, Nelson puts the probability that they’re all different
-at 1 − 10<sup>−433</sup>. Those will never be the same even across galactic timescales.
+that form near −15.4°C, Nelson puts the probability that any two of them match at
+10<sup>−433</sup>. Those will never be the same even across galactic timescales.
 
 And before you object to the math, let me leave this quote here:
 
@@ -327,8 +328,8 @@ guitar strings](https://blog.veitheller.de/gauge.html), the answer changes with
 every new variable.
 
 As for the uniqueness of snowflakes, oxygen isotopes are a killer, but also a
-bit of a cheat. The visual answer is the one that I really care about, truth be
-told, but reality, as so very often, doesn’t match perception.
+bit of a cheat. The visual is what I really care about, truth be told, but
+reality, as so very often, doesn’t match perception.
 
 If you know what the distribution over Nelson’s reference classes actually
 looks like, do tell me. He assumes they’re all equally common, and maybe you
